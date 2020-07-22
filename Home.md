@@ -8,10 +8,30 @@ Data:
 
 Depending on the problem, the following factors should be determined:
 
-* First, find the coordinates where traffic accidents occur in the city of Medellín. For this, I will use the open data source of the city hall of Medellin published on its government page. https://geomedellin-m-medellin.opendata.arcgis.com/datasets/accidentalidad-georreferenciada-2019/data
+1. First, find the coordinates where traffic accidents occur in the city of Medellín. For this, I will use the open data source of the city hall of Medellin published on its government page. https://geomedellin-m-medellin.opendata.arcgis.com/datasets/accidentalidad-georreferenciada-2019/data
 
-* Second, determining the location of the highest accident rate, it is necessary to identify the points of interest closest to where the accidents happen, for this I will use the service obtained from the Foursquare API.
+The data contains the following fields that are crucial to perform the analysis: 
+
+- OBJECTID
+- RADICADO
+- FECHA
+- HORA
+- DIA
+- PERIODO
+- CLASE
+- DIRECCION
+- DIRECCION_ENC
+- CBML
+- TIPO_GEOCOD
+- GRAVEDAD
+- BARRIO
+- COMUNA
+- DISENO
+- DIA_NOMBRE
+- MES
+- MES_NOMBRE
+- X
+- Y
 
 
-
-
+2. Second, determining the location of the highest accident rate, it is necessary to identify the points of interest closest to where the accidents happen, for this I will use the service obtained from the Foursquare API.
